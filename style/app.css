@@ -1,0 +1,279 @@
+.stApp {
+    background-color: #fff5f5;
+    color: #333333;
+}
+
+[data-testid="stMarkdownContainer"] p,
+[data-testid="stMarkdownContainer"] h1,
+[data-testid="stMarkdownContainer"] h2,
+[data-testid="stMarkdownContainer"] h3,
+[data-testid="stMarkdownContainer"] strong,
+[data-testid="stWidgetLabel"] p,
+[data-testid="stCaptionContainer"] p {
+    color: #333333 !important;
+    opacity: 1 !important;
+}
+
+[data-testid="stMarkdownContainer"] a {
+    color: #b71c1c !important;
+    opacity: 1 !important;
+}
+
+.titulo {
+    text-align: center;
+    color: #b71c1c !important;
+    font-size: 42px;
+    font-weight: bold;
+}
+
+.subtitulo {
+    text-align: center;
+    color: #444444 !important;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.card {
+    background-color: #ffffff !important;
+    color: #555555 !important;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0px 2px 10px rgba(0,0,0,0.10);
+    margin-bottom: 20px;
+}
+
+.card p {
+    color: #555555 !important;
+}
+
+.card h3 {
+    color: #c62828 !important;
+}
+
+label {
+    color: #222222 !important;
+    font-weight: 600 !important;
+}
+
+input {
+    background-color: #ffffff !important;
+    color: #222222 !important;
+    border: 1px solid #cccccc !important;
+}
+
+div[data-baseweb="select"] > div {
+    background-color: #ffffff !important;
+    color: #222222 !important;
+    border-color: #cccccc !important;
+}
+
+div[data-baseweb="select"] span {
+    color: #222222 !important;
+}
+
+textarea {
+    background-color: #ffffff !important;
+    color: #222222 !important;
+    border: 1px solid #cccccc !important;
+}
+
+div[role="radiogroup"] label {
+    color: #222222 !important;
+}
+
+.stButton > button {
+    background-color: #c62828 !important;
+    color: white !important;
+    border: none !important;
+    border-radius: 10px !important;
+    padding: 10px !important;
+    font-weight: bold !important;
+}
+
+.stButton > button p {
+    color: #ffffff !important;
+}
+
+.stButton > button:hover {
+    background-color: #a51f1f !important;
+    color: white !important;
+}
+
+hr {
+    border-color: #dddddd !important;
+}
+
+.rodape {
+    text-align: center;
+    color: #777777 !important;
+    margin-top: 40px;
+}
+
+.titulo-quiz {
+    text-align: center;
+    color: #b71c1c !important;
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.gota-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: transparent !important;
+    margin: 10px auto 25px;
+}
+
+.gota {
+    width: 145px;
+    height: 160px;
+    overflow: visible;
+    background: transparent !important;
+}
+
+.liquido-gota {
+    transform: translateY(var(--nivel));
+    animation: preencherGota 0.9s ease-in-out forwards;
+}
+
+.onda-gota {
+    animation: movimentoOnda 2s linear infinite;
+}
+
+.gota.completa {
+    animation: pulsarGota 1.8s ease-in-out infinite;
+    animation-delay: 0.9s;
+    transform-origin: center;
+}
+
+.gota-porcentagem {
+    color: #b71c1c !important;
+    font-size: 32px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.gota-descricao {
+    color: #777777 !important;
+    font-size: 14px;
+    text-align: center;
+}
+
+.card-quiz {
+    background-color: #ffffff;
+    border-radius: 16px;
+    padding: 25px;
+    text-align: center;
+    box-shadow: 0 3px 12px rgba(183, 28, 28, 0.08);
+    margin-bottom: 20px;
+    animation: aparecerPergunta 0.4s ease-out;
+}
+
+.numero-pergunta {
+    color: #b71c1c !important;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.pergunta-quiz {
+    color: #333333 !important;
+    font-size: 23px;
+    font-weight: 600;
+}
+
+@keyframes preencherGota {
+    from {
+        transform: translateY(var(--nivel-anterior));
+    }
+
+    to {
+        transform: translateY(var(--nivel));
+    }
+}
+
+@keyframes movimentoOnda {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-100px);
+    }
+}
+
+@keyframes pulsarGota {
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.06);
+    }
+}
+
+@keyframes aparecerPergunta {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .gota,
+    .liquido-gota,
+    .onda-gota,
+    .card-quiz {
+        animation: none !important;
+    }
+}
+.footer {
+    text-align: center;
+    border-top: 1px solid #e6bcbc;
+    margin-top: 40px;
+    padding: 25px 10px;
+}
+
+.footer-titulo {
+    color: #b71c1c !important;
+    font-size: 23px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.footer-subtitulo {
+    color: #555555 !important;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.footer-links a {
+    color: #b71c1c !important;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+.footer-direitos {
+    color: #777777 !important;
+    font-size: 12px;
+}
